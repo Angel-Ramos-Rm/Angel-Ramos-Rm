@@ -27,7 +27,7 @@
 ## 📂 Proyectos destacados
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [sleep-academic-performance](https://github.com/Angel-Ramos-Rm/sleep-academic-performance) | Análisis de la relación entre hábitos de sueño y rendimiento académico | Python |
+| [vigilancia-epidemiologica](https://github.com/Angel-Ramos-Rm/vigilancia-epidemiologica) |Ingesta, validación y auditoría de datos abiertos respiratorios con ajuste numérico de modelos compartimentales SIR | MySQL, Docker, Python |
 
 ---
 
