@@ -28,6 +28,8 @@
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | [vigilancia-epidemiologica](https://github.com/Angel-Ramos-Rm/vigilancia-epidemiologica) |Ingesta, validación y auditoría de datos abiertos respiratorios con ajuste numérico de modelos compartimentales SIR | MySQL, Docker, Python |
+| [actuarial-dashboard](https://github.com/Angel-Ramos-Rm/actuarial-dashboard) | Plataforma analítica multipágina que unifica ingeniería de datos, inferencia estadística aprendizaje automático supervisado y no supervisado, modelado actuarial. | Python |
+
 
 ---
 
