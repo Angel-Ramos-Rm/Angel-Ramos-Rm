@@ -24,7 +24,7 @@
 
 ---
 
-## 📂 Proyectos destacados
+## 📂 Proyectos destacados para portafolio 
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | [vigilancia-epidemiologica](https://github.com/Angel-Ramos-Rm/vigilancia-epidemiologica) |Ingesta, validación y auditoría de datos abiertos respiratorios con ajuste numérico de modelos compartimentales SIR | MySQL, Docker, Python |
